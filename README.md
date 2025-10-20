@@ -1,25 +1,21 @@
-# [Silica & Silicon](https://mods.factorio.com/mod/bzsilicon)
+**This is an unofficial forked version and it stays until Brevven takes over again.**
 
-Mod for Factorio, adds a simple "Vanilla+" version of Silica and Silicon to the game with some fiber optics and optional intermediates.
-Doesn't require or any new buildings.
+**Compatibility with Space Age is explicitly excluded. Stick to the original mod for Space Age.**
 
+# Silica & Silicon
+Adds Silica, Silicon, and some basic Fiber Optics to the game, with an option for more intermediates including silicon wafers, silicone and more. On Nauvis, this all derives from stone, and the amount of stone is increased by default. In Space Age, stone can be crushed to silica, and a new plant called Razorgrass is added along with a new silica production chain for Gleba.
 
-## Version History
-See changelog.
+This mod is more complex than Titanium, Lead or Tin, and should play well with any or all of them.
 
-## Created by
-
-- [brevven](https://mods.factorio.com/user/brevven) (code, design, graphics)
+## Credits
+- Brevven ([Original mod](https://mods.factorio.com/mod/bzsilicon))
+- [cackling fiend](https://mods.factorio.com/user/cackling.fiend) (mod integrations and maintenance)
 - [snouz](https://github.com/snouz) (graphics)
-
-### Thanks to 
 - [GeneralTank](https://mods.factorio.com/user/GeneralTank) (compatibility for stacking and crating, design contributions)
 - [ZombieMooose](https://mods.factorio.com/user/ZombieMooose) (design contributions)
 - [nihilistzsche](https://github.com/nihilistzsche) (compatibility)
 
-
 ### Localization
-
 Thanks to
 - [yokmp](https://mods.factorio.com/user/yokmp) (de)
 - [Spectrus1702](https://github.com/Spectrus1702) (ru)

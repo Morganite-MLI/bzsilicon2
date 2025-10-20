@@ -1,22 +1,22 @@
 {
-    "name": "bzsilicon2",
-    "version": "2.0.16",
-    "factorio_version": "2.0",
-    "title": "Silica & Silicon",
-    "author": "Brevven",
-    "contact": "",
-    "homepage": "",
-    "dependencies": [
-      "? space-age",
-      "? Krastorio2",
-      "? Krastorio2-spaced-out",
-      "? space-exploration",
-      "? 248k-Redux",
-      "? aai-industry",
-      "? modmashsplinterelectronics",
-      "? bztitanium",
-      "(?) IndustrialRevolution",
-	    "base"
-    ],
+  "name": "bzsilicon2",
+  "version": "2.0.19",
+  "factorio_version": "2.0",
+  "title": "Silica & Silicon - Legacy",
+  "description": "Adds silica, silicon, and basic fiber optics to the game.",
+  "author": "Brevven, cackling fiend",
+  "homepage": "https://discord.gg/ufvFUJtVwk",
+  "dependencies": [
+    "base",
+    "? Krastorio2",
+    "? Krastorio2-spaced-out",
+    "? space-exploration",
+    "? 248k-Redux",
+    "? aai-industry",
+    "? modmashsplinterelectronics",
+    "? bztitanium",
+    "(?) IndustrialRevolution",
+    "! space-age"
+  ]
 }
 
