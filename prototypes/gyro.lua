@@ -9,11 +9,11 @@ gyro_ingredients = {  -- outputs 4
   util.item(silicon, 4)}
 
 gyro_prereqs = {util.me.silicon_processing}
-if mods.bzcarbon then
+if mods["bzcarbon2"] then
   table.insert(gyro_ingredients, util.item("diamond", 1))
   table.insert(gyro_prereqs, "diamond-processing")
 end
-if mods.bztungsten and not mods["space-age"] then
+if mods.bztungsten2 and not mods["space-age"] then
   table.insert(gyro_ingredients, util.item("tungsten-plate", 1))
   table.insert(gyro_prereqs, "tungsten-processing")
 elseif mods.bztitanium and data.raw.item["titanium-plate"] then
