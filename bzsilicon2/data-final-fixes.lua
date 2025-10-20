@@ -1,6 +1,6 @@
 require("deadlock-stacking")
 
-local util = require("__bzsilicon__.data-util");
+local util = require("data-util");
  
 -- Mod Mash Splinter Electronics
 if mods.modmashsplinterelectronics then

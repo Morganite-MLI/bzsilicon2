@@ -22,7 +22,7 @@ local function razorgrass_variations()
     local sy = math.floor((i-1)/per_row) * width -- Shadow images are rotated
     local variation = {
       trunk = {
-        filename = "__bzsilicon__/graphics/entity/razorgrass.png",
+        filename = "__bzsilicon2__/graphics/entity/razorgrass.png",
         flags = { "mipmap" },
         surface = "gleba",
         width = width,
@@ -34,7 +34,7 @@ local function razorgrass_variations()
         scale = 0.33 * scale_multiplier
       },
       leaves = {
-        filename = "__bzsilicon__/graphics/entity/razorgrass-leaves.png",
+        filename = "__bzsilicon2__/graphics/entity/razorgrass-leaves.png",
         flags = { "mipmap" },
         surface = "gleba",
         width = width,
@@ -46,7 +46,7 @@ local function razorgrass_variations()
         scale = 0.33 * scale_multiplier
       },
       normal = {
-        filename = "__bzsilicon__/graphics/entity/razorgrass-normal.png",
+        filename = "__bzsilicon2__/graphics/entity/razorgrass-normal.png",
         surface = "gleba",
         width = width,
         height = height,
@@ -64,8 +64,8 @@ local function razorgrass_variations()
         surface = "gleba",
         filenames =
         {
-          "__bzsilicon__/graphics/entity/razorgrass-shadow.png",
-          "__bzsilicon__/graphics/entity/razorgrass-shadow2.png",
+          "__bzsilicon2__/graphics/entity/razorgrass-shadow.png",
+          "__bzsilicon2__/graphics/entity/razorgrass-shadow2.png",
         },
         width = height,  --shadows are rotated
         height = width,  --shadows are rotated
@@ -122,7 +122,7 @@ data:extend({
   {
     type = "plant",
     name = "razorgrass-plant", --silica
-    icon = "__bzsilicon__/graphics/technology/razorgrass.png",
+    icon = "__bzsilicon2__/graphics/technology/razorgrass.png",
     icon_size = 256,
     growth_ticks = 5 * 60 * 60,
     agricultural_tower_tint = {primary = {.2, .7, .7}, secondary = {.4, .9, .9}},
@@ -216,7 +216,7 @@ data:extend({
     type = "technology",
     name = "razorgrass",
     icon_size = 256,
-    icon = "__bzsilicon__/graphics/technology/razorgrass.png",
+    icon = "__bzsilicon2__/graphics/technology/razorgrass.png",
     effects = util.me.more_intermediates() and {
       { type = "unlock-recipe", recipe = "silicone", },
       { type = "unlock-recipe", recipe = "razorgrass-dried", },
@@ -236,13 +236,13 @@ data:extend({
   {
     type = "item",
     name = "razorgrass",
-    icon = "__bzsilicon__/graphics/icons/razorgrass.png",
+    icon = "__bzsilicon2__/graphics/icons/razorgrass.png",
     icon_size = 128,
     pictures = {
-      {filename="__bzsilicon__/graphics/icons/razorgrass.png", size=128, scale=.3},
-      {filename="__bzsilicon__/graphics/icons/razorgrass-1.png", size=128, scale=.3},
-      {filename="__bzsilicon__/graphics/icons/razorgrass-2.png", size=128, scale=.3},
-      {filename="__bzsilicon__/graphics/icons/razorgrass-3.png", size=128, scale=.3},
+      {filename="__bzsilicon2__/graphics/icons/razorgrass.png", size=128, scale=.3},
+      {filename="__bzsilicon2__/graphics/icons/razorgrass-1.png", size=128, scale=.3},
+      {filename="__bzsilicon2__/graphics/icons/razorgrass-2.png", size=128, scale=.3},
+      {filename="__bzsilicon2__/graphics/icons/razorgrass-3.png", size=128, scale=.3},
     },
     inventory_move_sound = space_age_item_sounds.agriculture_inventory_move,
     pick_sound = space_age_item_sounds.agriculture_inventory_pickup,
@@ -260,13 +260,13 @@ data:extend({
   {
     type = "item",
     name = "razorgrass-dried",
-    icon = "__bzsilicon__/graphics/icons/razorgrass-dried.png",
+    icon = "__bzsilicon2__/graphics/icons/razorgrass-dried.png",
     icon_size = 128,
     pictures = {
-      {filename="__bzsilicon__/graphics/icons/razorgrass-dried.png", size=128, scale=.3},
-      {filename="__bzsilicon__/graphics/icons/razorgrass-dried-1.png", size=128, scale=.3},
-      {filename="__bzsilicon__/graphics/icons/razorgrass-dried-2.png", size=128, scale=.3},
-      {filename="__bzsilicon__/graphics/icons/razorgrass-dried-3.png", size=128, scale=.3},
+      {filename="__bzsilicon2__/graphics/icons/razorgrass-dried.png", size=128, scale=.3},
+      {filename="__bzsilicon2__/graphics/icons/razorgrass-dried-1.png", size=128, scale=.3},
+      {filename="__bzsilicon2__/graphics/icons/razorgrass-dried-2.png", size=128, scale=.3},
+      {filename="__bzsilicon2__/graphics/icons/razorgrass-dried-3.png", size=128, scale=.3},
     },
     inventory_move_sound = space_age_item_sounds.agriculture_inventory_move,
     pick_sound = space_age_item_sounds.agriculture_inventory_pickup,
@@ -283,7 +283,7 @@ data:extend({
   {
     type = "item",
     name = "razorgrass-ash",
-    icon = "__bzsilicon__/graphics/icons/ash.png",
+    icon = "__bzsilicon2__/graphics/icons/ash.png",
     icon_size = 64,
     inventory_move_sound = item_sounds.sulfur_inventory_move,
     pick_sound = item_sounds.resource_inventory_pickup,
@@ -314,8 +314,8 @@ data:extend({
     type = "recipe",
     name = "razorgrass-ash-washing",
     icons = {
-      { icon = "__bzsilicon__/graphics/icons/ash.png", icon_size = 64, scale=0.5, shift = {-4,-4}},
-      { icon = "__bzsilicon__/graphics/icons/silica.png", icon_size = 64, scale=0.25, shift={8, 8}},
+      { icon = "__bzsilicon2__/graphics/icons/ash.png", icon_size = 64, scale=0.5, shift = {-4,-4}},
+      { icon = "__bzsilicon2__/graphics/icons/silica.png", icon_size = 64, scale=0.25, shift={8, 8}},
     },
     subgroup = "agriculture-processes",
     category = "chemistry",
@@ -334,15 +334,15 @@ data:extend({
   {
     type = "item",
     name = "razorgrass-seed",
-    icon = "__bzsilicon__/graphics/icons/razorgrass-seed.png",
+    icon = "__bzsilicon2__/graphics/icons/razorgrass-seed.png",
     icon_size = 128,
     localised_name = {"item-name.razorgrass-seed"},
     localised_description = {"item-description.razorgrass-seed"},
     pictures = {
-      {filename="__bzsilicon__/graphics/icons/razorgrass-seed.png", size=128, scale=.25},
-      {filename="__bzsilicon__/graphics/icons/razorgrass-seed-1.png", size=128, scale=.25},
-      {filename="__bzsilicon__/graphics/icons/razorgrass-seed-2.png", size=128, scale=.25},
-      {filename="__bzsilicon__/graphics/icons/razorgrass-seed-3.png", size=128, scale=.25},
+      {filename="__bzsilicon2__/graphics/icons/razorgrass-seed.png", size=128, scale=.25},
+      {filename="__bzsilicon2__/graphics/icons/razorgrass-seed-1.png", size=128, scale=.25},
+      {filename="__bzsilicon2__/graphics/icons/razorgrass-seed-2.png", size=128, scale=.25},
+      {filename="__bzsilicon2__/graphics/icons/razorgrass-seed-3.png", size=128, scale=.25},
     },
     subgroup = "agriculture-processes",
     order = "a[seeds]-r[razorgrass-seed]",

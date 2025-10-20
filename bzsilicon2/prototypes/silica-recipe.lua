@@ -1,5 +1,5 @@
 -- Silica
-local util = require("__bzsilicon__.data-util");
+local util = require("data-util");
 local item_sounds = require('__base__.prototypes.item_sounds')
 data:extend(
 {
@@ -52,7 +52,7 @@ data:extend(
   {
     type = "item",
     name = "silica",
-    icon = "__bzsilicon__/graphics/icons/silica.png",
+    icon = "__bzsilicon2__/graphics/icons/silica.png",
     icon_size = 64, icon_mipmaps = 3,
     inventory_move_sound = item_sounds.sulfur_inventory_move,
     pick_sound = item_sounds.resource_inventory_pickup,
@@ -66,7 +66,7 @@ data:extend(
     type = "technology",
     name = "silica-processing",
     icon_size = 256, icon_mipmaps = 4,
-    icon = "__bzsilicon__/graphics/technology/silica-processing.png",
+    icon = "__bzsilicon2__/graphics/technology/silica-processing.png",
     effects =
     {
       {
@@ -95,7 +95,7 @@ data:extend(
     type = "technology",
     name = "silica-processing",
     icon_size = 256, icon_mipmaps = 4,
-    icon = "__bzsilicon__/graphics/technology/silica-processing.png",
+    icon = "__bzsilicon2__/graphics/technology/silica-processing.png",
     prerequisites = {"logistic-science-pack"},
     effects =
     {

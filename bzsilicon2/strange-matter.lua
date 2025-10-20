@@ -1,8 +1,8 @@
-local util = require("__bzsilicon__.data-util");
+local util = require("data-util");
 
 
 local ore = "silica"
-local ore_icon = "__bzsilicon__/graphics/icons/silica.png"
+local ore_icon = "__bzsilicon2__/graphics/icons/silica.png"
 
 if mods["StrangeMatter"] then
 data:extend({

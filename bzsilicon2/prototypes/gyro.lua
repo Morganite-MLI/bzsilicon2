@@ -28,7 +28,7 @@ data:extend({
   {
     type = "item",
     name = "gyro",
-    icon = "__bzsilicon__/graphics/icons/gyro.png",
+    icon = "__bzsilicon2__/graphics/icons/gyro.png",
     icon_size = 128,
     inventory_move_sound = item_sounds.electric_small_inventory_move,
     pick_sound = item_sounds.electric_small_inventory_pickup,
@@ -53,7 +53,7 @@ data:extend({
     type = "technology",
     name = "gyro",
     icon_size = 256, 
-    icon = "__bzsilicon__/graphics/technology/gyro.png",
+    icon = "__bzsilicon2__/graphics/technology/gyro.png",
     effects = {{type = "unlock-recipe", recipe="gyro"}},
     unit =
     {

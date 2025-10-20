@@ -45,7 +45,7 @@ data:extend(
   {
     type = "item",
     name = "silicon",
-    icon = "__bzsilicon__/graphics/icons/silicon.png",
+    icon = "__bzsilicon2__/graphics/icons/silicon.png",
     icon_size = 64, icon_mipmaps = 3,
     inventory_move_sound = item_sounds.sulfur_inventory_move,
     pick_sound = item_sounds.resource_inventory_pickup,
@@ -60,7 +60,7 @@ data:extend(
     type = "technology",
     name = "silicon-processing",
     icon_size = 256, icon_mipmaps = 4,
-    icon = "__bzsilicon__/graphics/technology/silicon-processing.png",
+    icon = "__bzsilicon2__/graphics/technology/silicon-processing.png",
     effects =
     {
       {
@@ -93,7 +93,7 @@ data:extend({
   {
     type = "item",
     name = "silicon-wafer",
-    icon = "__bzsilicon__/graphics/icons/silicon-wafer.png",
+    icon = "__bzsilicon2__/graphics/icons/silicon-wafer.png",
     icon_size = 64, icon_mipmaps = 3,
     inventory_move_sound = item_sounds.electric_small_inventory_move,
     pick_sound = item_sounds.electric_small_inventory_pickup,
@@ -123,7 +123,7 @@ data:extend({
   {
     type = "item",
     name = "silicone",
-    icon = "__bzsilicon__/graphics/icons/silicone.png",
+    icon = "__bzsilicon2__/graphics/icons/silicone.png",
     icon_size = 64,
     subgroup = "intermediate-product",
     stack_size = util.get_stack_size(100),
@@ -133,7 +133,7 @@ data:extend({
   {
     type = "recipe",
     name = "silicone",
-    icon = "__bzsilicon__/graphics/icons/silicone-recipe.png",
+    icon = "__bzsilicon2__/graphics/icons/silicone-recipe.png",
     icon_size = 128,
     subgroup = "intermediate-product",
     category = mods["space-age"] and "organic-or-chemistry" or "crafting-with-fluid",
@@ -150,7 +150,7 @@ data:extend({
   {
     type = "item",
     name = "solar-cell",
-    icon = "__bzsilicon__/graphics/icons/solar-cell.png",
+    icon = "__bzsilicon2__/graphics/icons/solar-cell.png",
     icon_size = 64, icon_mipmaps = 3,
     inventory_move_sound = item_sounds.electric_small_inventory_move,
     pick_sound = item_sounds.electric_small_inventory_pickup,

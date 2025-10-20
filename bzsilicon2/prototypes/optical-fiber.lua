@@ -1,12 +1,12 @@
 -- Optical Fiber
-local util = require("__bzsilicon__.data-util");
+local util = require("data-util");
 local item_sounds = require('__base__.prototypes.item_sounds')
 data:extend(
 {
   {
     type = "item",
     name = "optical-fiber",
-    icon = "__bzsilicon__/graphics/icons/optical-fiber.png",
+    icon = "__bzsilicon2__/graphics/icons/optical-fiber.png",
     icon_size = 64, icon_mipmaps = 3,
     inventory_move_sound = item_sounds.wire_inventory_move,
     pick_sound = item_sounds.wire_inventory_pickup,
@@ -34,7 +34,7 @@ data:extend(
   {
     type = "technology",
     name = "fiber-optics",
-    icon = "__bzsilicon__/graphics/technology/optical-fiber-tech.png",
+    icon = "__bzsilicon2__/graphics/technology/optical-fiber-tech.png",
     icon_size = 256, icon_mipmaps = 4,
     effects =
     {
