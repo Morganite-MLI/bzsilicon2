@@ -96,7 +96,7 @@ data:extend(
     name = "silica-processing",
     icon_size = 256, icon_mipmaps = 4,
     icon = "__bzsilicon2__/graphics/technology/silica-processing.png",
-    prerequisites = {"logistic-science-pack"},
+    prerequisites = {"automation-science-pack"},
     effects =
     {
       {
@@ -109,8 +109,7 @@ data:extend(
       count = 10,
       ingredients =
       {
-        {"automation-science-pack", 1},
-        {"logistic-science-pack", 1},
+        {"automation-science-pack", 1}
       },
       time = 30
     },

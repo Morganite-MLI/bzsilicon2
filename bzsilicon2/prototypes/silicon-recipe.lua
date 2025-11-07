@@ -13,8 +13,6 @@ local prerequisites = {}
 
 if util.me.more_intermediates() and mods["space-age"] then
   prerequisites = {"silica-processing", "sulfur-processing"}
-else
-  prerequisites = {"silica-processing", "logistic-science-pack"}
 end
 
 data:extend(
