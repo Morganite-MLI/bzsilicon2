@@ -2,6 +2,7 @@
 local util = require("data-util");
 local item_sounds = require('__base__.prototypes.item_sounds')
 local silicon = util.k2() and "kr-silicon" or "silicon"
+local silicon_processing = util.k2() and "kr-silicon-processing" or "silicon-processing"
 if util.k2() then
   util.remove_raw("recipe", "kr-silicon")
   util.remove_recipe_effect("kr-silicon-processing", "kr-silicon")
@@ -191,10 +192,10 @@ data:extend({
   },
 })
 util.add_new_crafting_category("handcrafting", true)
-util.add_unlock("silicon-processing", "silicon-wafer-by-hand")
+util.add_unlock(silicon_processing, "silicon-wafer-by-hand")
 end
 if not mods["space-age"] then
-  util.add_unlock("silicon-processing", "silicone")
+  util.add_unlock(silicon_processing, "silicone")
 end
 end
 util.add_effect("kr-fluids-chemistry", {type="unlock-recipe", recipe="kr-hydrogen-chloride"})
