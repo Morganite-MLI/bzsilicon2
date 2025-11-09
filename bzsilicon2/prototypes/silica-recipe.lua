@@ -1,5 +1,5 @@
 -- Silica
-local util = require("data-util");
+local util = require("data-util")
 local item_sounds = require('__base__.prototypes.item_sounds')
 data:extend(
 {
@@ -77,7 +77,10 @@ data:extend(
         type = "unlock-recipe",
         recipe = "kr-quartz"
       },
-    },
+      {
+        type = "unlock-recipe",
+        recipe = "kr-filtration-plant"
+      },},
     prerequisites = {"kr-fluids-chemistry", "kr-stone-processing"},
     unit =
     {
