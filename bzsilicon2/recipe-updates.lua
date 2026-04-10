@@ -25,7 +25,7 @@ if util.me.use_gyros() then
   util.add_prerequisite("jetpack-2", "gyro")
   
   --K2
-  util.add_ingredient("advanced-exoskeleton-equipment", "gyro", 4)
+  util.add_ingredient("kr-advanced-exoskeleton-equipment", "gyro", 4)
   util.add_ingredient("kr-laser-artillery-turret", "gyro", 4)
   util.add_ingredient("kr-railgun-turret", "gyro", 4)
   util.add_ingredient("kr-advanced-tank", "gyro", 4)
