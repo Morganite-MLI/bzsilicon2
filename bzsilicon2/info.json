@@ -1,6 +1,6 @@
 {
   "name": "bzsilicon2",
-  "version": "2.0.22",
+  "version": "2.1.0",
   "factorio_version": "2.0",
   "title": "Silica & Silicon - Legacy",
   "description": "Adds silica, silicon, and basic fiber optics to the game.",
@@ -8,6 +8,7 @@
   "homepage": "https://discord.gg/ufvFUJtVwk",
   "dependencies": [
     "base",
+    "bzlib",
     "? Krastorio2",
     "? Krastorio2-spaced-out",
     "? space-exploration",
