@@ -272,7 +272,7 @@ if mods["extended-research-system"] and mods["Bio_Industries"] then
   data:extend({{
       type = "recipe",
       name = "bi-stone-crusher-ers",
-      category = "crafting",
+      categories = {"crafting"},
       enabled = true,
       energy_required = 6,
       ingredients = {util.item("iron-plate", 100), util.item("iron-gear-wheel", 5)},
@@ -287,7 +287,7 @@ end
 if mods["space-age"] then
   local sand = mods["Krastorio2"] and "kr-sand" or "sand"
   if data.raw.item[sand] and data.raw.recipe[sand] and #data.raw.recipe[sand].ingredients == 1 then
-    data.raw.recipe[sand].category = "basic-crushing"
+    data.raw.recipe[sand].categories = {"basic-crushing"}
     log(serpent.block(data.raw.recipe.sand))
     if data.raw.recipe.sand.ingredients[1].name == "stone" then
       util.replace_ingredient("silica", "stone", sand, 1)

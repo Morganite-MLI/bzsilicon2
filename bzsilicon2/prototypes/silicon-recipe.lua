@@ -21,7 +21,7 @@ data:extend(
   util.k2() and {
     type = "recipe",
     name = "kr-silicon",
-    category = "smelting",
+    categories = {"smelting"},
     enabled = false,
     energy_required = 14.4,
     allow_productivity = true,
@@ -33,7 +33,7 @@ data:extend(
   } or {
     type = "recipe",
     name = "silicon",
-    category = "smelting",
+    categories = {"smelting"},
     enabled = false,
     energy_required = 3.2,
     allow_productivity = true,
@@ -105,7 +105,7 @@ data:extend({
   {
     type = "recipe",
     name = "silicon-wafer",
-    category = "crafting-with-fluid",
+    categories = {"crafting-with-fluid"},
     subgroup = "intermediate-product",
     enabled = false,
     energy_required = 2,
@@ -135,7 +135,7 @@ data:extend({
     icon = "__bzsilicon2__/graphics/icons/silicone-recipe.png",
     icon_size = 128,
     subgroup = "intermediate-product",
-    category = mods["space-age"] and "organic-or-chemistry" or "crafting-with-fluid",
+    categories = mods["space-age"] and {"organic", "chemistry"} or {"crafting-with-fluid"},
     enabled = false,
     energy_required = 10,
     allow_productivity = true,
@@ -162,7 +162,7 @@ data:extend({
   {
     type = "recipe",
     name = "solar-cell",
-    category = "crafting",
+    categories = {"crafting"},
     subgroup = "intermediate-product",
     enabled = false,
     energy_required = 2,
@@ -180,7 +180,7 @@ data:extend({
     type = "recipe",
     name = "silicon-wafer-by-hand",
     localised_name = {"item-name.silicon-wafer"},
-    category = "handcrafting",
+    categories = {"handcrafting"},
     subgroup = "intermediate-product",
     enabled = false,
     energy_required = 2,

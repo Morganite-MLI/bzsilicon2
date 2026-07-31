@@ -13,7 +13,7 @@ if mods["space-exploration"] then
       {type="item", name="silica", amount=18},
       {type="fluid", name="se-pyroflux", amount=10},
     }
-    recipe.category = "smelting" -- now uses pyroflux so can't be kiln in se 0.6
+    recipe.categories = {"smelting"} -- now uses pyroflux so can't be kiln in se 0.6
     recipe.energy_required=21.6
     recipe.results = {
       {type="item", name = "kr-silicon", amount = 6},
@@ -29,7 +29,7 @@ if mods["space-exploration"] then
     {
       type = "recipe",
       name = "silicon-smelting-vulcanite",
-      category = "smelting",
+      categories = {"smelting"},
       order = "d[silicon]",
       energy_required = 6,
       enabled = false,

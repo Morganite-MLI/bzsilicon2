@@ -41,7 +41,7 @@ data:extend({
   {
     type = "recipe",
     name = "gyro",
-    category = "crafting",
+    categories = {"crafting"},
     subgroup = "intermediate-product",
     enabled = false,
     energy_required = 12,
