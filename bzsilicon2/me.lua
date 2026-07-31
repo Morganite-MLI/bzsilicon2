@@ -1,5 +1,6 @@
 local me = {} 
-me.name = "bzsilicon2"
+me.name = "bzsilicon"
+me.filename = "bzsilicon2"
 me.resources = {{"razorgrass-plant", "gleba"}}
 me.silicon_processing = (mods and data.raw.technology["kr-silicon-processing"] and "kr-silicon-processing") or "silicon-processing"
 me.recipes = {"silica", "silicon", "optical-fiber", "silicon-wafer", "solar-cell", "gyro", "silicon-smelting-vulcanite"}
